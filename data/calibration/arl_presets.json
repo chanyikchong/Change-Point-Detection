@@ -1,0 +1,2245 @@
+{
+  "detectors": {
+    "CUSUM": {
+      "class": "CUSUM",
+      "allowance_param": "v",
+      "allowance_values": {
+        "0.1": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 5.955078,
+              "achieved_arl": 44.8,
+              "default_params": {
+                "v": 0.1
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 7.90332,
+              "achieved_arl": 94.7,
+              "default_params": {
+                "v": 0.1
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 9.851562,
+              "achieved_arl": 178.2,
+              "default_params": {
+                "v": 0.1
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 11.410156,
+              "achieved_arl": 297.7,
+              "default_params": {
+                "v": 0.1
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 12.96875,
+              "achieved_arl": 451.0,
+              "default_params": {
+                "v": 0.1
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 16.085938,
+              "achieved_arl": 876.8,
+              "default_params": {
+                "v": 0.1
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 16.085938,
+              "achieved_arl": 881.3,
+              "default_params": {
+                "v": 0.1
+              }
+            }
+          }
+        },
+        "0.5": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 2.643066,
+              "achieved_arl": 49.4,
+              "default_params": {
+                "v": 0.5
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 3.422363,
+              "achieved_arl": 111.3,
+              "default_params": {
+                "v": 0.5
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 4.006836,
+              "achieved_arl": 219.8,
+              "default_params": {
+                "v": 0.5
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 4.20166,
+              "achieved_arl": 280.9,
+              "default_params": {
+                "v": 0.5
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 4.786133,
+              "achieved_arl": 531.8,
+              "default_params": {
+                "v": 0.5
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 5.175781,
+              "achieved_arl": 787.2,
+              "default_params": {
+                "v": 0.5
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 5.175781,
+              "achieved_arl": 907.9,
+              "default_params": {
+                "v": 0.5
+              }
+            }
+          }
+        },
+        "1.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 1.376709,
+              "achieved_arl": 45.6,
+              "default_params": {
+                "v": 1.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 1.766357,
+              "achieved_arl": 107.4,
+              "default_params": {
+                "v": 1.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 2.058594,
+              "achieved_arl": 199.5,
+              "default_params": {
+                "v": 1.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 2.253418,
+              "achieved_arl": 310.6,
+              "default_params": {
+                "v": 1.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 2.448242,
+              "achieved_arl": 489.7,
+              "default_params": {
+                "v": 1.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 2.643066,
+              "achieved_arl": 712.0,
+              "default_params": {
+                "v": 1.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 2.740479,
+              "achieved_arl": 947.4,
+              "default_params": {
+                "v": 1.0
+              }
+            }
+          }
+        },
+        "2.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.298767,
+              "achieved_arl": 55.1,
+              "default_params": {
+                "v": 2.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.512177,
+              "achieved_arl": 109.3,
+              "default_params": {
+                "v": 2.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 0.694824,
+              "achieved_arl": 185.5,
+              "default_params": {
+                "v": 2.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 0.792236,
+              "achieved_arl": 273.9,
+              "default_params": {
+                "v": 2.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 0.987061,
+              "achieved_arl": 516.3,
+              "default_params": {
+                "v": 2.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 1.084473,
+              "achieved_arl": 712.6,
+              "default_params": {
+                "v": 2.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 1.181885,
+              "achieved_arl": 1032.9,
+              "default_params": {
+                "v": 2.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "RobustCUSUM_HL": {
+      "class": "RobustCUSUM",
+      "allowance_param": "v",
+      "allowance_values": {
+        "0.1": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 6.734375,
+              "achieved_arl": 49.6,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 9.072266,
+              "achieved_arl": 111.6,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 11.410156,
+              "achieved_arl": 212.8,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 12.96875,
+              "achieved_arl": 331.4,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 14.527344,
+              "achieved_arl": 469.8,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 17.644531,
+              "achieved_arl": 874.9,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 17.644531,
+              "achieved_arl": 891.1,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "hodges_lehmann"
+              }
+            }
+          }
+        },
+        "0.5": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 2.837891,
+              "achieved_arl": 44.2,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 3.812012,
+              "achieved_arl": 108.7,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 4.396484,
+              "achieved_arl": 204.5,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 4.786133,
+              "achieved_arl": 305.0,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 5.175781,
+              "achieved_arl": 450.1,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 5.955078,
+              "achieved_arl": 859.3,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 5.955078,
+              "achieved_arl": 990.6,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "hodges_lehmann"
+              }
+            }
+          }
+        },
+        "1.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 1.668945,
+              "achieved_arl": 55.5,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 1.961182,
+              "achieved_arl": 93.7,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 2.35083,
+              "achieved_arl": 200.6,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 2.545654,
+              "achieved_arl": 303.4,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 2.837891,
+              "achieved_arl": 552.3,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 3.032715,
+              "achieved_arl": 743.2,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 3.130127,
+              "achieved_arl": 975.0,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "hodges_lehmann"
+              }
+            }
+          }
+        },
+        "2.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.445068,
+              "achieved_arl": 54.8,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.597412,
+              "achieved_arl": 88.8,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 0.889648,
+              "achieved_arl": 192.8,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 0.987061,
+              "achieved_arl": 280.1,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 1.181885,
+              "achieved_arl": 487.5,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 1.376709,
+              "achieved_arl": 876.2,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "hodges_lehmann"
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 1.376709,
+              "achieved_arl": 927.6,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "hodges_lehmann"
+              }
+            }
+          }
+        }
+      }
+    },
+    "RobustCUSUM_TM": {
+      "class": "RobustCUSUM",
+      "allowance_param": "v",
+      "allowance_values": {
+        "0.1": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 6.734375,
+              "achieved_arl": 49.3,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "trimean"
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 8.682617,
+              "achieved_arl": 96.8,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "trimean"
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 11.410156,
+              "achieved_arl": 212.3,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "trimean"
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 12.96875,
+              "achieved_arl": 328.6,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "trimean"
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 14.527344,
+              "achieved_arl": 466.1,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "trimean"
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 17.644531,
+              "achieved_arl": 864.3,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "trimean"
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 18.423828,
+              "achieved_arl": 1008.9,
+              "default_params": {
+                "v": 0.1,
+                "estimator": "trimean"
+              }
+            }
+          }
+        },
+        "0.5": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 2.837891,
+              "achieved_arl": 44.2,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "trimean"
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 3.812012,
+              "achieved_arl": 107.5,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "trimean"
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 4.396484,
+              "achieved_arl": 205.2,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "trimean"
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 4.786133,
+              "achieved_arl": 301.3,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "trimean"
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 5.175781,
+              "achieved_arl": 445.6,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "trimean"
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 5.955078,
+              "achieved_arl": 856.3,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "trimean"
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 5.955078,
+              "achieved_arl": 1010.9,
+              "default_params": {
+                "v": 0.5,
+                "estimator": "trimean"
+              }
+            }
+          }
+        },
+        "1.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 1.668945,
+              "achieved_arl": 55.3,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "trimean"
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 1.961182,
+              "achieved_arl": 93.7,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "trimean"
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 2.35083,
+              "achieved_arl": 202.1,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "trimean"
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 2.545654,
+              "achieved_arl": 306.8,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "trimean"
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 2.837891,
+              "achieved_arl": 546.0,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "trimean"
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 3.032715,
+              "achieved_arl": 737.1,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "trimean"
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 3.130127,
+              "achieved_arl": 969.8,
+              "default_params": {
+                "v": 1.0,
+                "estimator": "trimean"
+              }
+            }
+          }
+        },
+        "2.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.445068,
+              "achieved_arl": 54.8,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "trimean"
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.597412,
+              "achieved_arl": 88.7,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "trimean"
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 0.889648,
+              "achieved_arl": 193.8,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "trimean"
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 0.987061,
+              "achieved_arl": 281.4,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "trimean"
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 1.181885,
+              "achieved_arl": 481.8,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "trimean"
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 1.376709,
+              "achieved_arl": 884.4,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "trimean"
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 1.376709,
+              "achieved_arl": 939.2,
+              "default_params": {
+                "v": 2.0,
+                "estimator": "trimean"
+              }
+            }
+          }
+        }
+      }
+    },
+    "MWCUSUM": {
+      "class": "MWCUSUM",
+      "allowance_param": "k",
+      "allowance_values": {
+        "0.1": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 16.109375,
+              "achieved_arl": 45.0,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 31.71875,
+              "achieved_arl": 92.5,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 62.9375,
+              "achieved_arl": 214.5,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 94.15625,
+              "achieved_arl": 313.7,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 125.375,
+              "achieved_arl": 509.6,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 187.8125,
+              "achieved_arl": 842.9,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 187.8125,
+              "achieved_arl": 881.3,
+              "default_params": {
+                "k": 0.1
+              }
+            }
+          }
+        },
+        "0.5": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 4.402344,
+              "achieved_arl": 47.4,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 8.304688,
+              "achieved_arl": 93.5,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 16.109375,
+              "achieved_arl": 214.3,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 23.914062,
+              "achieved_arl": 327.4,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 23.914062,
+              "achieved_arl": 460.7,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 31.71875,
+              "achieved_arl": 845.6,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 31.71875,
+              "achieved_arl": 1006.8,
+              "default_params": {
+                "k": 0.5
+              }
+            }
+          }
+        },
+        "1.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.621948,
+              "achieved_arl": 55.3,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.987793,
+              "achieved_arl": 109.4,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 1.475586,
+              "achieved_arl": 215.2,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 1.475586,
+              "achieved_arl": 272.5,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 1.475586,
+              "achieved_arl": 476.8,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 1.963379,
+              "achieved_arl": 803.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 1.475586,
+              "achieved_arl": 936.3,
+              "default_params": {
+                "k": 1.0
+              }
+            }
+          }
+        },
+        "2.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.016102,
+              "achieved_arl": 180.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.016102,
+              "achieved_arl": 350.2,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 0.016102,
+              "achieved_arl": 682.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 0.016102,
+              "achieved_arl": 1023.3,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 0.016102,
+              "achieved_arl": 1715.1,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 0.016102,
+              "achieved_arl": 2676.1,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 0.016102,
+              "achieved_arl": 3413.1,
+              "default_params": {
+                "k": 2.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "MCUSUM": {
+      "class": "MCUSUM",
+      "allowance_param": "k",
+      "allowance_values": {
+        "0.1": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 9.550781,
+              "achieved_arl": 51.0,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 12.660156,
+              "achieved_arl": 100.1,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 15.769531,
+              "achieved_arl": 193.7,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 18.101562,
+              "achieved_arl": 277.0,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 21.210938,
+              "achieved_arl": 457.9,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 24.320312,
+              "achieved_arl": 732.2,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 25.875,
+              "achieved_arl": 901.2,
+              "default_params": {
+                "k": 0.1
+              }
+            }
+          }
+        },
+        "0.5": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 4.886719,
+              "achieved_arl": 46.3,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 6.052734,
+              "achieved_arl": 110.3,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 6.830078,
+              "achieved_arl": 204.9,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 7.21875,
+              "achieved_arl": 275.9,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 7.996094,
+              "achieved_arl": 478.6,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 8.773438,
+              "achieved_arl": 770.3,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 9.162109,
+              "achieved_arl": 1095.3,
+              "default_params": {
+                "k": 0.5
+              }
+            }
+          }
+        },
+        "1.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 2.943359,
+              "achieved_arl": 55.7,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 3.332031,
+              "achieved_arl": 106.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 3.720703,
+              "achieved_arl": 193.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 4.012207,
+              "achieved_arl": 304.3,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 4.303711,
+              "achieved_arl": 457.1,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 4.692383,
+              "achieved_arl": 800.6,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 4.886719,
+              "achieved_arl": 1109.2,
+              "default_params": {
+                "k": 1.0
+              }
+            }
+          }
+        },
+        "2.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 1.194336,
+              "achieved_arl": 49.1,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 1.437256,
+              "achieved_arl": 102.9,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 1.680176,
+              "achieved_arl": 209.6,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 1.777344,
+              "achieved_arl": 273.7,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 1.923096,
+              "achieved_arl": 482.1,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 2.117432,
+              "achieved_arl": 785.1,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 2.166016,
+              "achieved_arl": 1019.5,
+              "default_params": {
+                "k": 2.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "SSCUSUM": {
+      "class": "SSCUSUM",
+      "allowance_param": "k",
+      "allowance_values": {
+        "0.1": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 4.786133,
+              "achieved_arl": 51.3,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 5.955078,
+              "achieved_arl": 93.2,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 7.513672,
+              "achieved_arl": 209.7,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 8.292969,
+              "achieved_arl": 267.0,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 9.851562,
+              "achieved_arl": 547.4,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 10.630859,
+              "achieved_arl": 727.7,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 11.410156,
+              "achieved_arl": 1029.0,
+              "default_params": {
+                "k": 0.1
+              }
+            }
+          }
+        },
+        "0.5": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 1.571533,
+              "achieved_arl": 46.6,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 1.86377,
+              "achieved_arl": 98.2,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 2.058594,
+              "achieved_arl": 196.9,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 2.204712,
+              "achieved_arl": 299.2,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 2.35083,
+              "achieved_arl": 442.7,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 2.545654,
+              "achieved_arl": 867.5,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 2.59436,
+              "achieved_arl": 1018.1,
+              "default_params": {
+                "k": 0.5
+              }
+            }
+          }
+        },
+        "1.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 250.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 500.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 1000.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 1500.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 2500.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 4000.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 5000.0,
+              "default_params": {
+                "k": 1.0
+              }
+            }
+          }
+        },
+        "2.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 250.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 500.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 1000.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 1500.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 2500.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 4000.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 0.015816,
+              "achieved_arl": 5000.0,
+              "default_params": {
+                "k": 2.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "DDCUSUM": {
+      "class": "DDCUSUM",
+      "allowance_param": "k",
+      "allowance_values": {
+        "0.1": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.879688,
+              "achieved_arl": 53.2,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 1.074609,
+              "achieved_arl": 94.1,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 1.269531,
+              "achieved_arl": 181.0,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 1.513184,
+              "achieved_arl": 313.1,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 1.659375,
+              "achieved_arl": 510.2,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 1.854297,
+              "achieved_arl": 714.8,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 2.000488,
+              "achieved_arl": 946.9,
+              "default_params": {
+                "k": 0.1
+              }
+            }
+          }
+        },
+        "0.5": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 200.0,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 400.0,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 800.0,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 1200.0,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 2000.0,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 3000.0,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 3000.0,
+              "default_params": {
+                "k": 0.5
+              }
+            }
+          }
+        },
+        "1.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 200.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 400.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 800.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 1200.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 2000.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 3000.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 3000.0,
+              "default_params": {
+                "k": 1.0
+              }
+            }
+          }
+        },
+        "2.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 200.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 400.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 800.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 1200.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 2000.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 3000.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 3000.0,
+              "default_params": {
+                "k": 2.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "DDPlusCUSUM": {
+      "class": "DDPlusCUSUM",
+      "allowance_param": "k",
+      "allowance_values": {
+        "0.1": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 21.93125,
+              "achieved_arl": 51.3,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 37.525,
+              "achieved_arl": 88.3,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 75.025,
+              "achieved_arl": 180.5,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 125.0375,
+              "achieved_arl": 303.8,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 200.05,
+              "achieved_arl": 486.6,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 300.025,
+              "achieved_arl": 735.6,
+              "default_params": {
+                "k": 0.1
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 400.05,
+              "achieved_arl": 981.9,
+              "default_params": {
+                "k": 0.1
+              }
+            }
+          }
+        },
+        "0.5": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 2.439062,
+              "achieved_arl": 48.1,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 3.608594,
+              "achieved_arl": 95.0,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 5.167969,
+              "achieved_arl": 201.3,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 6.3375,
+              "achieved_arl": 281.7,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 8.676563,
+              "achieved_arl": 475.0,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 11.015625,
+              "achieved_arl": 733.6,
+              "default_params": {
+                "k": 0.5
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 12.575,
+              "achieved_arl": 925.2,
+              "default_params": {
+                "k": 0.5
+              }
+            }
+          }
+        },
+        "1.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 200.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 400.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 800.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 1200.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 2000.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 3000.0,
+              "default_params": {
+                "k": 1.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 3000.0,
+              "default_params": {
+                "k": 1.0
+              }
+            }
+          }
+        },
+        "2.0": {
+          "arls": {
+            "50": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 200.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "100": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 400.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "200": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 800.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "300": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 1200.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "500": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 2000.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "800": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 3000.0,
+              "default_params": {
+                "k": 2.0
+              }
+            },
+            "1000": {
+              "threshold_param": "h",
+              "threshold_value": 0.003173,
+              "achieved_arl": 3000.0,
+              "default_params": {
+                "k": 2.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "BOCPD": {
+      "class": "BOCPD",
+      "arls": {
+        "50": {
+          "threshold_param": "threshold",
+          "threshold_value": 0.000313,
+          "achieved_arl": 222.1,
+          "default_params": {
+            "hazard_lambda": 250,
+            "kappa_prior": 1.0
+          }
+        },
+        "100": {
+          "threshold_param": "threshold",
+          "threshold_value": 0.000313,
+          "achieved_arl": 387.1,
+          "default_params": {
+            "hazard_lambda": 250,
+            "kappa_prior": 1.0
+          }
+        },
+        "200": {
+          "threshold_param": "threshold",
+          "threshold_value": 0.000313,
+          "achieved_arl": 537.6,
+          "default_params": {
+            "hazard_lambda": 250,
+            "kappa_prior": 1.0
+          }
+        },
+        "300": {
+          "threshold_param": "threshold",
+          "threshold_value": 0.000313,
+          "achieved_arl": 561.3,
+          "default_params": {
+            "hazard_lambda": 250,
+            "kappa_prior": 1.0
+          }
+        },
+        "500": {
+          "threshold_param": "threshold",
+          "threshold_value": 0.000313,
+          "achieved_arl": 568.8,
+          "default_params": {
+            "hazard_lambda": 250,
+            "kappa_prior": 1.0
+          }
+        },
+        "800": {
+          "threshold_param": "threshold",
+          "threshold_value": 0.995,
+          "achieved_arl": 751.9,
+          "default_params": {
+            "hazard_lambda": 250,
+            "kappa_prior": 1.0
+          }
+        },
+        "1000": {
+          "threshold_param": "threshold",
+          "threshold_value": 0.999999,
+          "achieved_arl": 709.1,
+          "default_params": {
+            "hazard_lambda": 250,
+            "kappa_prior": 1.0
+          }
+        }
+      }
+    },
+    "MSSAChangePointDetector": {
+      "class": "MSSAChangePointDetector",
+      "arls": {
+        "50": {
+          "threshold_param": "h",
+          "threshold_value": 12.695312,
+          "achieved_arl": 47.5,
+          "default_params": {
+            "lag": 10,
+            "rank": 2
+          }
+        },
+        "100": {
+          "threshold_param": "h",
+          "threshold_value": 39.984375,
+          "achieved_arl": 107.1,
+          "default_params": {
+            "lag": 10,
+            "rank": 2
+          }
+        },
+        "200": {
+          "threshold_param": "h",
+          "threshold_value": 63.375,
+          "achieved_arl": 179.0,
+          "default_params": {
+            "lag": 10,
+            "rank": 2
+          }
+        },
+        "300": {
+          "threshold_param": "h",
+          "threshold_value": 78.96875,
+          "achieved_arl": 285.5,
+          "default_params": {
+            "lag": 10,
+            "rank": 2
+          }
+        },
+        "500": {
+          "threshold_param": "h",
+          "threshold_value": 110.15625,
+          "achieved_arl": 537.2,
+          "default_params": {
+            "lag": 10,
+            "rank": 2
+          }
+        },
+        "800": {
+          "threshold_param": "h",
+          "threshold_value": 125.75,
+          "achieved_arl": 779.3,
+          "default_params": {
+            "lag": 10,
+            "rank": 2
+          }
+        },
+        "1000": {
+          "threshold_param": "h",
+          "threshold_value": 141.34375,
+          "achieved_arl": 974.0,
+          "default_params": {
+            "lag": 10,
+            "rank": 2
+          }
+        }
+      }
+    },
+    "IidChangePointDetector": {
+      "arls": {
+        "50": {
+          "threshold_param": "confidence",
+          "threshold_value": 50.0,
+          "achieved_arl": 1872.4,
+          "default_params": {
+            "change_history_length": 20
+          }
+        },
+        "100": {
+          "threshold_param": "confidence",
+          "threshold_value": 50.0,
+          "achieved_arl": 1872.4,
+          "default_params": {
+            "change_history_length": 20
+          }
+        },
+        "200": {
+          "threshold_param": "confidence",
+          "threshold_value": 50.0,
+          "achieved_arl": 1872.4,
+          "default_params": {
+            "change_history_length": 20
+          }
+        },
+        "300": {
+          "threshold_param": "confidence",
+          "threshold_value": 50.0,
+          "achieved_arl": 1872.4,
+          "default_params": {
+            "change_history_length": 20
+          }
+        },
+        "500": {
+          "threshold_param": "confidence",
+          "threshold_value": 50.0,
+          "achieved_arl": 2302.7,
+          "default_params": {
+            "change_history_length": 20
+          }
+        },
+        "800": {
+          "threshold_param": "confidence",
+          "threshold_value": 50.0,
+          "achieved_arl": 3746.8,
+          "default_params": {
+            "change_history_length": 20
+          }
+        },
+        "1000": {
+          "threshold_param": "confidence",
+          "threshold_value": 50.0,
+          "achieved_arl": 4779.2,
+          "default_params": {
+            "change_history_length": 20
+          }
+        }
+      },
+      "class": "IidChangePointDetector"
+    }
+  },
+  "metadata": {
+    "target_arls": [
+      50,
+      100,
+      200,
+      300,
+      500,
+      800,
+      1000
+    ],
+    "allowance_values": [
+      0.1,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "n_simulations": 400,
+    "random_state": 42,
+    "reference_data": "N(0,1) univariate n=500, N(0,I_3) multivariate n=500"
+  }
+}
