@@ -1,6 +1,6 @@
 # Change Point Detection
 
-A modular Python library for online and offline change point detection. Implements 14 online detectors, 4 locators, 2 offline detectors, and 2 hierarchical frameworks from 15+ peer-reviewed publications, all behind a unified scikit-learn-style API.
+A modular Python library for online and offline change point detection. Implements 14 online detectors, 4 locators, 2 offline detectors, and 2 hierarchical frameworks from 15+ peer-reviewed publications, all behind a unified API.
 
 Supports univariate and multivariate data, parametric and nonparametric methods, Bayesian and frequentist approaches, and comes with built-in evaluation metrics, hyperparameter tuning, and 32 bundled real-world benchmark datasets.
 
